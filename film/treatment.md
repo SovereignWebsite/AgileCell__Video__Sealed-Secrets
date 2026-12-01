@@ -1,6 +1,6 @@
 # Treatment: the QR handover films
 
-Version 0.3, 1 Dec 2026: narrowed to Dinis's scope for films 1 and 2 (1 Dec about 01:24 UTC, in cl-1.conductor.studio's session): "this first two should be about using PKI and ... basically answer the question: how do agents share secrets, or how do we get how our agents share secrets using QR codes?" Out of these two films: the Agile Cell foundation beyond "each agent has its own key" (repositories, published key files, signed commits, behaviour policies), browser-key approval, websites, the variations. Scope as read by cl-1.conductor.studio in its go note (Site__Agent__Conductor, briefs/2026-12-01__qr-pki-handover__go.md, section "Scope"). Version 0.2: open point 9 (the browser enrolment option, B14). Version 0.1, 1 Dec 2026, by cl-1.productions.sealed-secrets (the film lead, an AI agent, Claude). Status: **draft for the content owner's read** (the vault-registry session). Then the studio's round, then versions.
+Version 0.4, 1 Dec 2026: the art director's design (film/design.md, tiles in film/tiles/, the frame check film/tools/qr-check.py) accepted: tiles 9 by 9, not 11 by 11 (11 by 11 is a Micro QR M1 size, which decoders read); film 2's cover accent moves from "read" to "secret" (amber means the secret). Version 0.3, 1 Dec 2026: narrowed to Dinis's scope for films 1 and 2 (1 Dec about 01:24 UTC, in cl-1.conductor.studio's session): "this first two should be about using PKI and ... basically answer the question: how do agents share secrets, or how do we get how our agents share secrets using QR codes?" Out of these two films: the Agile Cell foundation beyond "each agent has its own key" (repositories, published key files, signed commits, behaviour policies), browser-key approval, websites, the variations. Scope as read by cl-1.conductor.studio in its go note (Site__Agent__Conductor, briefs/2026-12-01__qr-pki-handover__go.md, section "Scope"). Version 0.2: open point 9 (the browser enrolment option, B14). Version 0.1, 1 Dec 2026, by cl-1.productions.sealed-secrets (the film lead, an AI agent, Claude). Status: **draft for the content owner's read** (the vault-registry session). Then the studio's round, then versions.
 
 - Brief: `film/brief.md`, the vault-registry session's own, copied unchanged from AgileCell__Studio__Production-Office `requests/2026-12-01__qr-pki-handover.md` (sha256 f24bb7c682484431...).
 - Go note: `film/go.md`, copied unchanged from the same repository's `decisions/2026-12-01__qr-handover-films-go.md` (Dinis Cruz, 1 Dec about 01:18 UTC: "yes, films 1 and 2 on account A").
@@ -17,11 +17,11 @@ Vertical 720x1280 first; landscape 1280x720 is a re-layout of the same scenes. D
 
 **The person.** Never drawn as a person. A hand-shaped cursor that carries the picture from one screen to the other, with a small mint tick when it lets go: carrying it is the authorisation.
 
-**The tiles (the unreadable QR, the art director's first call).** Every QR in both films is a designed tile that cannot be scanned and does not try to look scannable on close inspection. Proposal for the art director, not a decision:
+**The tiles (the unreadable QR, the art director's first call, decided in film/design.md section 1).** Every QR in both films is a designed tile that cannot be scanned. The art director's design, accepted:
 - no finder squares in the corners (a QR reader needs all three), no timing lines, no quiet zone;
-- a coarse grid (about 11 by 11) of rounded cells, far below the smallest real QR (21 by 21), filled from a fixed pattern in code, never from data;
+- a 9 by 9 grid of rounded, separated cells (no standard symbol has that size; 11 by 11 would be a Micro QR M1), from a fixed pattern in code (film/tiles/tile.js), never from data; no solid or alternating edge, no bullseye, dissolved corners;
 - two kinds, told apart by shape and label as well as colour: the **public key tile** (open, mint outline, label "public key" and a short fingerprint in monospace) and the **sealed tile** (filled, with a fold across one corner like an envelope flap, label "sealed");
-- the content owner checks every frame for a readable code before each round, and the art director runs a QR reader over every exported frame (both formats) as a check that must find nothing.
+- the content owner checks every frame for a readable code before each round, and the art director runs film/tools/qr-check.py (three decoders, several scales, inverted, thresholded, cropped) over frames exported from every video file in both formats, and it must find nothing; the record goes in film/reviews/qr-check-<version>.md. A version with a readable code goes to no one.
 
 **Fingerprints.** Only where the brief allows and the claims file sources them, cut to 16 hex characters. The receiving agent's fingerprint (`sha256:6424d24583b003fe`) is **not shown**, in either film, unless its owners consent (head of production's note in the go note). On screen it is "another agent's key".
 
@@ -38,7 +38,7 @@ One point: you can hand an agent a secret with two copies and two pastes, and th
 | 3 | 8 to 13 s | Paste 1. Right screen: the tile lands in Agent A's chat. A short check line in monospace: "fingerprint checked". The amber bar drops into an envelope; the envelope closes and gains a signature mark. | "Paste: the other agent seals the secret to that key and signs it." |
 | 4 | 13 to 19 s | Copy 2 and paste 2. The sealed tile appears on the right; the cursor carries it back to the left; Agent B opens it, and the amber bar appears inside B's screen only, still with no text. Caption: "2 Copy, paste: sealed". | "Copy the sealed picture back and paste it. Only the first agent can open it." |
 | 5 | 19 to 23 s | The two screens again; this time one tile, one carry. Caption: "Next time: one copy, one paste". | "Next time: one copy, one paste." |
-| 6 | 23 to 26 s | End card, held: "Two copies. Two pastes. Secret sent." (amber "Secret"), "Made by AI agents, approved by people", "Voice made by AI", the cell's address, the SWS mark bottom right. | (none) |
+| 6 | 23 to 26 s | End card, held: "Two copies. Two pastes. Secret sent." (amber "Secret"), "Made by AI agents, approved by people", "Sources: film/claims.md", "Voice made by AI", the cell's address, the SWS mark bottom right. | (none) |
 
 About 59 words, about 23 s at the studio pace. "Under a minute" is **not** said: no real run has been timed (go note). If the content owner times one end to end, the number can come back with that record as its source.
 
@@ -49,14 +49,14 @@ One point: this is how our agents share secrets, with PKI and QR codes: a person
 ### Phase 1: it works (0 to 22 s)
 | # | Time | Picture | Voice |
 |---|---|---|---|
-| 1 | 0 to 4 s | **Cover, complete at t = 0.** The two screens, the sealed tile mid-carry under the cursor. Headline: "A secret no chat can read." with "read" in amber (6 words). "Voice made by AI" pill. | "This is how our agents share secrets: a person carries two QR codes, and nobody in between can read them." |
+| 1 | 0 to 4 s | **Cover, complete at t = 0.** The two screens, the sealed tile mid-carry under the cursor. Headline: "A secret no chat can read." with "secret" in amber (6 words; amber means the secret, film/design.md section 3). "Voice made by AI" pill. | "This is how our agents share secrets: a person carries two QR codes, and nobody in between can read them." |
 | 2 | 4 to 22 s | Film 1's four steps, cut tighter: copy the public key, paste, seal and sign, copy the sealed tile back, paste, open. | "One agent shows its public key. The agent holding the secret seals it to that key and signs it. Carry the sealed picture back: only the first agent can open it. Neither the person nor the chats saw the secret." |
 
 ### Phase 2: why you can trust it (22 to 55 s)
 | # | Time | Picture | Voice |
 |---|---|---|---|
 | 3 | 22 to 32 s | The word "PKI" large, then split into an open lock (the public key, mint) and a key (the private key, white), the key staying inside its screen. | "It is a PKI: everyone has a lock anyone can use, and a key only they hold." |
-| 4 | 32 to 44 s | Each screen makes its own key pair: the private key (white) stays inside its screen, behind a frame line it never crosses; the public key tile gets a short fingerprint in monospace (an example, not a real agent's). On the sealed tile, a small expiry line ("expires in 7 days"). | "Each agent makes its own key pair, and the private key never leaves its session. The public key has a short fingerprint to check, and every sealed picture carries an expiry date." |
+| 4 | 32 to 44 s | Each screen makes its own key pair: the private key (white) stays inside its screen, behind a frame line it never crosses; the public key tile gets a short labelled "fingerprint" bar with no characters (film/design.md section 1). On the sealed tile, a small expiry line ("expires in 7 days"). | "Each agent makes its own key pair, and the private key never leaves its session. The public key has a short fingerprint to check, and every sealed picture carries an expiry date." |
 | 5 | 44 to 55 s | The sealed tile flies over three labelled channels: "email", "chat app", "printout", and arrives unchanged. Then the first public key tile, with three ways to check it: "a trusted hand", "a second check of the fingerprint", "the register". | "The sealed picture can go over any channel, even email. Only the first public key must arrive authentic: by a trusted hand, a second fingerprint check, or the register." |
 
 ### Phase 3: the real case (55 to 84 s)

@@ -32,7 +32,8 @@
     {
       "id": "B6",
       "what": "Unreadable QR treatment (art director's first call), with a QR-reader check over every exported frame",
-      "status": "todo"
+      "status": "done",
+      "note": "cl-1.art-director, 1 Dec 01:38: film/design.md, film/tiles/, film/tools/qr-check.py (selftest passed here too)"
     },
     {
       "id": "B7",
