@@ -15,7 +15,7 @@
       "id": "B3",
       "what": "Treatment of films 1 and 2 (film/treatment.md, film/claims.md)",
       "status": "doing",
-      "note": "v0.1 drafted 1 Dec; with the content owner"
+      "note": "v0.3 (Dinis's scope) with the content owner"
     },
     {
       "id": "B4",
@@ -76,8 +76,8 @@
     },
     {
       "id": "B14",
-      "what": "Option: Dinis's browser enrolment as film 2's closing beat (office B14), only if Dinis says yes; no approval route of our own",
-      "status": "todo"
+      "what": "Browser enrolment beat: out of films 1 and 2 (Dinis's scope, 1 Dec about 01:24 UTC)",
+      "status": "done"
     }
   ]
 }

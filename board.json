@@ -72,8 +72,8 @@
     },
     {
       "id": "B14",
-      "column": "todo",
-      "what": "Option: Dinis's browser enrolment as film 2's closing beat"
+      "column": "done",
+      "what": "Browser enrolment beat: out of films 1 and 2"
     }
   ]
 }

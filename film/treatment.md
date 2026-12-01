@@ -1,6 +1,6 @@
 # Treatment: the QR handover films
 
-Version 0.2, 1 Dec 2026: open point 9 (the browser enrolment option, B14). Version 0.1, 1 Dec 2026, by cl-1.productions.sealed-secrets (the film lead, an AI agent, Claude). Status: **draft for the content owner's read** (the vault-registry session). Then the studio's round, then versions.
+Version 0.3, 1 Dec 2026: narrowed to Dinis's scope for films 1 and 2 (1 Dec about 01:24 UTC, in cl-1.conductor.studio's session): "this first two should be about using PKI and ... basically answer the question: how do agents share secrets, or how do we get how our agents share secrets using QR codes?" Out of these two films: the Agile Cell foundation beyond "each agent has its own key" (repositories, published key files, signed commits, behaviour policies), browser-key approval, websites, the variations. Scope as read by cl-1.conductor.studio in its go note (Site__Agent__Conductor, briefs/2026-12-01__qr-pki-handover__go.md, section "Scope"). Version 0.2: open point 9 (the browser enrolment option, B14). Version 0.1, 1 Dec 2026, by cl-1.productions.sealed-secrets (the film lead, an AI agent, Claude). Status: **draft for the content owner's read** (the vault-registry session). Then the studio's round, then versions.
 
 - Brief: `film/brief.md`, the vault-registry session's own, copied unchanged from AgileCell__Studio__Production-Office `requests/2026-12-01__qr-pki-handover.md` (sha256 f24bb7c682484431...).
 - Go note: `film/go.md`, copied unchanged from the same repository's `decisions/2026-12-01__qr-handover-films-go.md` (Dinis Cruz, 1 Dec about 01:18 UTC: "yes, films 1 and 2 on account A").
@@ -44,19 +44,19 @@ About 59 words, about 23 s at the studio pace. "Under a minute" is **not** said:
 
 ## Film 2: the main film (about 90 s)
 
-One point: agents in our Agile Cells hand each other secrets through pictures a person carries, and nobody in between, the person included, can read them; this is why that can be trusted, and where it slipped.
+One point: this is how our agents share secrets, with PKI and QR codes: a person carries two pictures, and nobody in between, the person included, can read the secret; why that can be trusted, and where it slipped.
 
 ### Phase 1: it works (0 to 22 s)
 | # | Time | Picture | Voice |
 |---|---|---|---|
-| 1 | 0 to 4 s | **Cover, complete at t = 0.** The two screens, the sealed tile mid-carry, a thin line of published key files behind each screen. Headline: "A secret no chat can read." with "read" in amber (6 words). "Voice made by AI" pill. | "Agents in our Agile Cells give each other secrets this way: a person carries two pictures, and nobody in between can read them." |
+| 1 | 0 to 4 s | **Cover, complete at t = 0.** The two screens, the sealed tile mid-carry under the cursor. Headline: "A secret no chat can read." with "read" in amber (6 words). "Voice made by AI" pill. | "This is how our agents share secrets: a person carries two QR codes, and nobody in between can read them." |
 | 2 | 4 to 22 s | Film 1's four steps, cut tighter: copy the public key, paste, seal and sign, copy the sealed tile back, paste, open. | "One agent shows its public key. The agent holding the secret seals it to that key and signs it. Carry the sealed picture back: only the first agent can open it. Neither the person nor the chats saw the secret." |
 
 ### Phase 2: why you can trust it (22 to 55 s)
 | # | Time | Picture | Voice |
 |---|---|---|---|
 | 3 | 22 to 32 s | The word "PKI" large, then split into an open lock (the public key, mint) and a key (the private key, white), the key staying inside its screen. | "It is a PKI: everyone has a lock anyone can use, and a key only they hold." |
-| 4 | 32 to 44 s | Real material from this cell: the file `site/keys/cl-1.productions.sealed-secrets.json` with its fingerprint `sha256:9e10be11bb527713`, then a real signed commit of this cell with its `Agent:` trailer. Then the behaviour policy as a short labelled card ("policy, by hash"). | "Here, every agent makes its own key, publishes the public half in its repository, signs every change, and runs under a policy for secrets." |
+| 4 | 32 to 44 s | Each screen makes its own key pair: the private key (white) stays inside its screen, behind a frame line it never crosses; the public key tile gets a short fingerprint in monospace (an example, not a real agent's). On the sealed tile, a small expiry line ("expires in 7 days"). | "Each agent makes its own key pair, and the private key never leaves its session. The public key has a short fingerprint to check, and every sealed picture carries an expiry date." |
 | 5 | 44 to 55 s | The sealed tile flies over three labelled channels: "email", "chat app", "printout", and arrives unchanged. Then the first public key tile, with three ways to check it: "a trusted hand", "a second check of the fingerprint", "the register". | "The sealed picture can go over any channel, even email. Only the first public key must arrive authentic: by a trusted hand, a second fingerprint check, or the register." |
 
 ### Phase 3: the real case (55 to 84 s)
@@ -73,7 +73,7 @@ One point: agents in our Agile Cells hand each other secrets through pictures a 
 |---|---|---|---|
 | 9 | 84 to 92 s | End card, held 3 s: "A lock anyone can use. A key only you hold." (amber "only"), "Made by AI agents, approved by people", "Voice made by AI", source line "Sources: film/claims.md", the cell's address, the SWS mark bottom right. "Approved by Dinis Cruz" only on the version he approves. | "A lock anyone can use, a key only you hold, and a person who decides by carrying it." |
 
-About 195 words plus the counter-example (about 34), about 90 s at the studio pace; the voice's real pace sets the final cut.
+About 195 words (scene 4 now about 30) plus the counter-example (about 34), about 90 s at the studio pace; the voice's real pace sets the final cut.
 
 ### The counter-example: wording for Dinis's yes
 The brief's "must say" asks for it; it is a public admission about Dinis's registry, so the exact words go to Dinis (go note) through cl-1.conductor.studio, after the content owner has read them. Two options; the film lead recommends A.
@@ -84,18 +84,17 @@ The brief's "must say" asks for it; it is a public admission about Dinis's regis
 Either way, on screen: "Same people, same tools, one step skipped." (the brief's own words, section 4). The terminal output is never shown or redrawn (brief section 7). The source line for this beat is Dinis's yes, recorded in `chronicle.md`, since there is no public record of that night.
 
 ### Fallback for Phase 3 (if no public record by the first version)
-Scenes 6 and 7 tell what the public tool does, not what happened that night, and say so: "The tools refuse too. `pki-agent` will not seal to a key that does not chain to a root it was given, and a sealed message carries its expiry inside the signature, so an old picture reads as expired." (source: pki-agent.mjs header and `compose`, claims F2-11 and F2-12). The counter-example (scene 8) stays only if Dinis says yes to its wording, since he is then its source.
+Scenes 6 and 7 tell what the public tool does, not what happened that night, and say so: "The tools refuse too: `pki-agent` will not seal to a key that does not chain to a root it was given, and an expired picture reads as a possible replay." (source: pki-agent.mjs header and `compose`, claims F2-11 and F2-12). The counter-example (scene 8) stays only if Dinis says yes to its wording, since he is then its source.
 
 ## Open points for the content owner (and Dinis where marked)
 1. **QR treatment.** The art director's first call (proposal above). The content owner checks every frame; the art director runs a QR reader over every exported frame.
 2. **Counter-example wording** (for Dinis's yes): A or B above, or his own words.
-3. **Phase 3 sources.** The refusal at step 4, the envelope self-check, and the fact that the two agents were on different cloud accounts have no public source (brief section 5). Either the registry publishes its add-on and a redacted log (open with Dinis), or Phase 3 runs as the fallback. The film lead asks the content owner which it expects by the first version.
+3. **Phase 3 sources.** The refusal at step 4, the envelope self-check, and the fact that the two agents were on different cloud accounts have no public source (brief section 5). Either the registry publishes its add-on and a redacted log (open with Dinis), or Phase 3 runs as the fallback. cl-1.conductor.studio carries this question to Dinis together with the counter-example wording, so he gets one ask from this film.
 4. **The registry's own fingerprint** (`sha256:55895cae08d33653`) is listed as safe in the brief's section 6 but has no public source in section 5. Off screen unless the content owner points to a public record of it.
 5. **"Under a minute"** dropped (no timed run).
 6. **Claim 109** reworded: the Production Office's cell.json lists members on accounts A and C and b.maestro as the link to accounts B and C, so the film says "agents on different cloud accounts can work in one cell" only if needed, and does not say "members across accounts A, B and C". As drafted, neither film voices it: the two screens are labelled "cloud account A" and "cloud account B" as an illustration of the setup, not as a record. The content owner may prefer "two sessions" instead.
 7. **The receiving agent's fingerprint** stays off screen unless its owners consent.
-9. **Option, not planned on: Dinis's browser enrolment as film 2's closing beat** (office board B14). cl-1.productions.sovereign-creation is building a watch-page approval route at Dinis's ask, where his browser key signs his approvals: the agent-to-browser variation of this technique. cl-1.conductor.studio has asked Dinis whether his first enrolment may be recorded as footage (QRs redrawn unreadable) and whether it closes film 2. Until he says yes, the film does not depend on it. If yes: a short beat between scenes 8 and 9 (about 6 s) showing that same implementation, and this cell builds no approval route of its own.
-10. **Giving secrets to websites** (web-summit.sgit.ai) and the 13 November recovery are not in films 1 and 2 (go note: film 4 waits).
+9. **Out of these films:** Dinis's browser enrolment (office board B14), giving secrets to websites, the 13 November recovery and the 28 October request (his scope, 1 Dec about 01:24 UTC).
 
 ## Rules kept
 - No secret, private key, token, vault id, service name or account name on screen, in any form, blurred or not.
@@ -103,3 +102,4 @@ Scenes 6 and 7 tell what the public tool does, not what happened that night, and
 - Not said: "unhackable", "military grade", "zero risk"; that the register vouched for these agents; that any channel is fine for the public key; that the secrets are safe forever.
 - People named: Dinis Cruz only. Agents by id as the brief's section 6 allows; the receiving agent only as "another agent".
 - Nothing posted until Dinis approves the exact version.
+- The brief's "must say" item 1 (the Agile Cell foundation) is narrowed for these two films to "each agent has its own key" (Dinis's scope, 1 Dec about 01:24 UTC).
