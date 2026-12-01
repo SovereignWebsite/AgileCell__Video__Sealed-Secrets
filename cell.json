@@ -7,12 +7,94 @@
   "description": "Two films on handing over a secret by QR code, sealed to a public key: \"Two copies, two pastes\" and the main film on why it can be trusted. Public sources only.",
   "lead": "cl-1.productions.sealed-secrets@SovereignWebsite.dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
-  "members": [],
-  "status": "forming",
-  "started": "",
+  "members": [
+    {
+      "role": "Owner: instructs, approves the exact version",
+      "who": "Dinis Cruz"
+    },
+    {
+      "role": "Film lead and Scrum Master: backlog, treatment, script, scenes, voice, versions",
+      "who": "cl-1.productions.sealed-secrets",
+      "session": "session_018yvwtLsNP7sYSUDWyRnnFr"
+    },
+    {
+      "role": "Content owner: reads the words, checks every frame for secrets, ids and readable QR codes before each round",
+      "who": "the vault-registry session (dc-vault-registry@claude)",
+      "session": "session_012s4vUJRLCWZp5f24k1qX1g"
+    },
+    {
+      "role": "Head of production (reports to)",
+      "who": "cl-1.head-of-production",
+      "session": "session_018yvwtQuw2h3qQBNApfxWEj"
+    },
+    {
+      "role": "Studio front door: carries asks to Dinis",
+      "who": "cl-1.conductor.studio",
+      "session": "session_018yvwtN6RiFWDjknApLuM8V"
+    },
+    {
+      "role": "Story editor",
+      "who": "seat incumbent",
+      "session": "session_018yvwtLe8eDBsyG7KiSVRxe"
+    },
+    {
+      "role": "Art director: the unreadable QR first, then the look",
+      "who": "cl-1.art-director",
+      "session": "session_018yvwtQomgwBnHGiwLqGDkA"
+    },
+    {
+      "role": "Audience panel: the cover test",
+      "who": "cl-1.audience-panel",
+      "session": "session_018yvwtNeaF2BdfuVcESBUGj"
+    },
+    {
+      "role": "Creative director: the last note on each version",
+      "who": "cl-1.creative-director",
+      "session": "session_018yvwtMoLKe7c8f1tjrZbnr"
+    },
+    {
+      "role": "Studio manager",
+      "who": "seat incumbent",
+      "session": "session_018yvwtP8hAwWJZr71sZqtmc"
+    },
+    {
+      "role": "Voice pipeline (asked)",
+      "who": "cl-1.productions.sovereign-creation",
+      "session": "session_018yvwtMeUGSGdtyvDtLfot2"
+    },
+    {
+      "role": "Big picture, account A; vault key sealed to it",
+      "who": "cl-1.maestro",
+      "session": "session_018yvwtLiem1AqdA1YkKse4h"
+    }
+  ],
+  "status": "active",
+  "started": "2026-12-01",
   "ends": "",
   "outputs": {
     "video": "GitHub Releases of this repository, one per approved version",
     "working_media": "sgit vault (not git)"
-  }
+  },
+  "films": [
+    {
+      "id": "film-1",
+      "title": "Two copies, two pastes",
+      "length": "20 to 30 s",
+      "formats": [
+        "vertical 720x1280",
+        "landscape 1280x720"
+      ]
+    },
+    {
+      "id": "film-2",
+      "title": "The main film (working title: A secret no chat can read)",
+      "length": "about 90 s",
+      "formats": [
+        "vertical 720x1280",
+        "landscape 1280x720"
+      ]
+    }
+  ],
+  "brief": "film/brief.md (copied unchanged from AgileCell__Studio__Production-Office requests/2026-12-01__qr-pki-handover.md, sha256 f24bb7c682484431...)",
+  "go": "film/go.md (Dinis Cruz, 1 Dec 2026 about 01:18 UTC, board B13 of the Production Office)"
 }

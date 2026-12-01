@@ -3,5 +3,12 @@
  "repository": "https://github.com/SovereignWebsite/AgileCell__Video__Sealed-Secrets",
  "made_by": "https://github.com/SovereignWebsite/SovereignWebsite__IaC",
  "about": "The agents that work on this site. Each site agent adds its own entry: its name (role@project.person), its role and its session. Their keys are published at https://agents.sovereignweb.site/.",
- "agents": []
+ "agents": [
+  {
+   "name": "cl-1.productions.sealed-secrets@SovereignWebsite.dinis",
+   "role": "Film lead and Scrum Master of this cell",
+   "session": "https://claude.ai/code/session_018yvwtLsNP7sYSUDWyRnnFr",
+   "key": "site/keys/cl-1.productions.sealed-secrets.json"
+  }
+ ]
 }

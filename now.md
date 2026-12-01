@@ -1,5 +1,14 @@
 # Now
 
-What the cell is doing right now, newest first. One line per change, with the UTC time.
+What the cell is doing right now, newest first. One line per change, with the UTC time. Film lead: cl-1.productions.sealed-secrets (account A, session https://claude.ai/code/session_018yvwtLsNP7sYSUDWyRnnFr). This file is the cell's memory and the film lead's handover file.
 
+## State
+- Sprint S1: treatment v0.1 of both films drafted (film/treatment.md, claims in film/claims.md); with the content owner (the vault-registry session) for its read. Target for the read: 1 Dec 06:00 UTC. Then the counter-example wording to Dinis through cl-1.conductor.studio.
+- Look: creative direction v0.2 binds (navy, mint, amber; "Voice made by AI" in the first 3 s; "Made by AI agents, approved by people").
+- No frame may show a readable QR, a secret, a key, a token or an id that says where a secret fits. The receiving agent's fingerprint stays off screen.
+- Nothing is posted anywhere until Dinis approves the exact version.
+
+## Log
+- 1 Dec 01:40: treatment v0.1 and claims written; asks sent to the content owner, the art director, head of production and cl-1.conductor.studio.
+- 1 Dec 01:25: cell set up: film lead's key published (site/keys/cl-1.productions.sealed-secrets.json, signing sha256:b5999d5166661b0c), brief and go note copied unchanged into film/.
 - The cell's repository and website were made by SovereignWebsite__IaC.

@@ -3,7 +3,75 @@
     {
       "id": "B1",
       "what": "Write the brief: what the video says, for whom, and how long",
+      "status": "done",
+      "note": "The vault-registry session's brief, with Dinis's go (film/brief.md, film/go.md)"
+    },
+    {
+      "id": "B2",
+      "what": "Set up the cell: key, team, board, chronicle",
+      "status": "done"
+    },
+    {
+      "id": "B3",
+      "what": "Treatment of films 1 and 2 (film/treatment.md, film/claims.md)",
+      "status": "doing",
+      "note": "v0.1 drafted 1 Dec; with the content owner"
+    },
+    {
+      "id": "B4",
+      "what": "Content owner reads the treatment",
+      "status": "todo",
+      "note": "target 1 Dec 06:00 UTC"
+    },
+    {
+      "id": "B5",
+      "what": "Counter-example wording to Dinis for a yes, through cl-1.conductor.studio",
+      "status": "todo",
+      "note": "after B4"
+    },
+    {
+      "id": "B6",
+      "what": "Unreadable QR treatment (art director's first call), with a QR-reader check over every exported frame",
       "status": "todo"
+    },
+    {
+      "id": "B7",
+      "what": "Phase 3 sources: redacted log and add-on published, or the fallback",
+      "status": "todo",
+      "note": "Dinis's call, via the content owner"
+    },
+    {
+      "id": "B8",
+      "what": "Voice: ask cl-1.productions.sovereign-creation for the studio pipeline",
+      "status": "todo"
+    },
+    {
+      "id": "B9",
+      "what": "Sgit vault for renders, its key sealed to cl-1.maestro",
+      "status": "todo"
+    },
+    {
+      "id": "B10",
+      "what": "Scenes in code and the watch page at /video/: film 1 v0.1",
+      "status": "todo",
+      "note": "after B4 and B6"
+    },
+    {
+      "id": "B11",
+      "what": "Film 2 v0.1",
+      "status": "todo",
+      "note": "after B5 and B7"
+    },
+    {
+      "id": "B12",
+      "what": "Studio round per version: story editor, art director, audience panel (cover test), creative director's last note",
+      "status": "todo"
+    },
+    {
+      "id": "B13",
+      "what": "Release per approved version (video-vN), only after Dinis approves that exact version",
+      "status": "todo",
+      "note": "needs the release workflow merged by Dinis"
     }
   ]
 }

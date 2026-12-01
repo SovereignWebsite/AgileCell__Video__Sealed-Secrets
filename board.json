@@ -7,8 +7,68 @@
   "cards": [
     {
       "id": "B1",
-      "column": "todo",
+      "column": "done",
       "what": "Write the brief"
+    },
+    {
+      "id": "B2",
+      "column": "done",
+      "what": "Set up the cell"
+    },
+    {
+      "id": "B3",
+      "column": "doing",
+      "what": "Treatment of films 1 and 2"
+    },
+    {
+      "id": "B4",
+      "column": "todo",
+      "what": "Content owner reads the treatment"
+    },
+    {
+      "id": "B5",
+      "column": "todo",
+      "what": "Counter-example wording to Dinis for a yes, through cl-1.conductor.studio"
+    },
+    {
+      "id": "B6",
+      "column": "todo",
+      "what": "Unreadable QR treatment"
+    },
+    {
+      "id": "B7",
+      "column": "todo",
+      "what": "Phase 3 sources"
+    },
+    {
+      "id": "B8",
+      "column": "todo",
+      "what": "Voice"
+    },
+    {
+      "id": "B9",
+      "column": "todo",
+      "what": "Sgit vault for renders, its key sealed to cl-1.maestro"
+    },
+    {
+      "id": "B10",
+      "column": "todo",
+      "what": "Scenes in code and the watch page at /video/"
+    },
+    {
+      "id": "B11",
+      "column": "todo",
+      "what": "Film 2 v0.1"
+    },
+    {
+      "id": "B12",
+      "column": "todo",
+      "what": "Studio round per version"
+    },
+    {
+      "id": "B13",
+      "column": "todo",
+      "what": "Release per approved version"
     }
   ]
 }
