@@ -69,6 +69,11 @@
       "id": "B13",
       "column": "todo",
       "what": "Release per approved version"
+    },
+    {
+      "id": "B14",
+      "column": "todo",
+      "what": "Option: Dinis's browser enrolment as film 2's closing beat"
     }
   ]
 }

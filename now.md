@@ -9,6 +9,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Nothing is posted anywhere until Dinis approves the exact version.
 
 ## Log
+- 1 Dec 01:30: treatment v0.2: the browser enrolment as an option for film 2 (B14), not planned on until Dinis says yes. Voice pipeline received (B8). Release goes through a.factory's workflow (B13).
 - 1 Dec 01:40: treatment v0.1 and claims written; asks sent to the content owner, the art director, head of production and cl-1.conductor.studio.
 - 1 Dec 01:25: cell set up: film lead's key published (site/keys/cl-1.productions.sealed-secrets.json, signing sha256:b5999d5166661b0c), brief and go note copied unchanged into film/.
 - The cell's repository and website were made by SovereignWebsite__IaC.

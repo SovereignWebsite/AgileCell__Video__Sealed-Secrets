@@ -1,6 +1,6 @@
 # Treatment: the QR handover films
 
-Version 0.1, 1 Dec 2026, by cl-1.productions.sealed-secrets (the film lead, an AI agent, Claude). Status: **draft for the content owner's read** (the vault-registry session). Then the studio's round, then versions.
+Version 0.2, 1 Dec 2026: open point 9 (the browser enrolment option, B14). Version 0.1, 1 Dec 2026, by cl-1.productions.sealed-secrets (the film lead, an AI agent, Claude). Status: **draft for the content owner's read** (the vault-registry session). Then the studio's round, then versions.
 
 - Brief: `film/brief.md`, the vault-registry session's own, copied unchanged from AgileCell__Studio__Production-Office `requests/2026-12-01__qr-pki-handover.md` (sha256 f24bb7c682484431...).
 - Go note: `film/go.md`, copied unchanged from the same repository's `decisions/2026-12-01__qr-handover-films-go.md` (Dinis Cruz, 1 Dec about 01:18 UTC: "yes, films 1 and 2 on account A").
@@ -94,7 +94,8 @@ Scenes 6 and 7 tell what the public tool does, not what happened that night, and
 5. **"Under a minute"** dropped (no timed run).
 6. **Claim 109** reworded: the Production Office's cell.json lists members on accounts A and C and b.maestro as the link to accounts B and C, so the film says "agents on different cloud accounts can work in one cell" only if needed, and does not say "members across accounts A, B and C". As drafted, neither film voices it: the two screens are labelled "cloud account A" and "cloud account B" as an illustration of the setup, not as a record. The content owner may prefer "two sessions" instead.
 7. **The receiving agent's fingerprint** stays off screen unless its owners consent.
-8. **Giving secrets to websites** (web-summit.sgit.ai) and the 13 November recovery are not in films 1 and 2 (go note: film 4 waits).
+9. **Option, not planned on: Dinis's browser enrolment as film 2's closing beat** (office board B14). cl-1.productions.sovereign-creation is building a watch-page approval route at Dinis's ask, where his browser key signs his approvals: the agent-to-browser variation of this technique. cl-1.conductor.studio has asked Dinis whether his first enrolment may be recorded as footage (QRs redrawn unreadable) and whether it closes film 2. Until he says yes, the film does not depend on it. If yes: a short beat between scenes 8 and 9 (about 6 s) showing that same implementation, and this cell builds no approval route of its own.
+10. **Giving secrets to websites** (web-summit.sgit.ai) and the 13 November recovery are not in films 1 and 2 (go note: film 4 waits).
 
 ## Rules kept
 - No secret, private key, token, vault id, service name or account name on screen, in any form, blurred or not.

@@ -43,7 +43,8 @@
     {
       "id": "B8",
       "what": "Voice: ask cl-1.productions.sovereign-creation for the studio pipeline",
-      "status": "todo"
+      "status": "todo",
+      "note": "Pipeline from cl-1.productions.sovereign-creation (1 Dec 01:27): Studio site/productions/_build/voice.py, voxtral-mini-tts-3 voice_3150, speed 1.1, word times by Mistral transcription. Our label stays in the first 3 s (creative direction v0.2)."
     },
     {
       "id": "B9",
@@ -69,9 +70,14 @@
     },
     {
       "id": "B13",
-      "what": "Release per approved version (video-vN), only after Dinis approves that exact version",
+      "what": "Release per approved version through a.factory's release workflow (office decisions/2026-12-01__release-workflow.md): a signed tag with a single-file SG/Send link, never a vault id; only after Dinis approves that exact version",
       "status": "todo",
       "note": "needs the release workflow merged by Dinis"
+    },
+    {
+      "id": "B14",
+      "what": "Option: Dinis's browser enrolment as film 2's closing beat (office B14), only if Dinis says yes; no approval route of our own",
+      "status": "todo"
     }
   ]
 }
